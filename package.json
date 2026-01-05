@@ -1,0 +1,19 @@
+{
+  "name": "project_02",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test-queries": "node ./test-queries.js",
+    "seed": "node ./seed.js",
+    "tables": "node ./tables.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "better-sqlite3": "^12.5.0"
+  }
+}
